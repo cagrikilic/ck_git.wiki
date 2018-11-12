@@ -1,3 +1,5 @@
-Welcome to the ck_git wiki!
+Example of adding math equations
+
+`![Example](https://latex.codecogs.com/gif.latex?%5Cfrac%7Ba%7D%7Bb%7D)`
 
 ![Example](https://latex.codecogs.com/gif.latex?%5Cfrac%7Ba%7D%7Bb%7D)
